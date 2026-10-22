@@ -12,6 +12,9 @@
     ./networking.nix
     ./git.nix
     ./readeck
+    # Workaround for https://www.php.net/archive/2026.php#2026-10-21-5
+    # TODO: Remove once updated to NixOS 26.05
+    ./php-overlay.nix
   ];
 
   boot.loader.grub.enable = true;

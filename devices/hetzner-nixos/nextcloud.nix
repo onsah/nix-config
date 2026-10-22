@@ -20,17 +20,6 @@
       # https://help.nextcloud.com/t/syncing-client-crashes-with-network-error-99/149047/22
       "bulkupload.enabled" = false;
     };
+    phpPackage = [ pkgs.php83 ];
   };
-
-  # services.nginx.virtualHosts.${config.services.nextcloud.hostName} = {
-  #   forceSSL = true;
-  #   enableACME = true;
-  # sslCertificate = "/var/nginx/ssl/nc-selfsigned.crt";
-  # sslCertificateKey = "/var/nginx/ssl/nc-selfsigned.key";
-  # };
-
-  # security.acme = {
-  #  acceptTerms = true;
-  #   defaults.email = "sahinonur2000@hotmail.com";   
-  # };
 }
